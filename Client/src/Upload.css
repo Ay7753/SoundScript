@@ -1,0 +1,10 @@
+.dashboard-card {
+    height: 22rem;
+    width: 50rem;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  margin: auto;
+}

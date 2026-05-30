@@ -1,0 +1,8 @@
+README.md
+app.py
+pyproject.toml
+SoundScript.egg-info/PKG-INFO
+SoundScript.egg-info/SOURCES.txt
+SoundScript.egg-info/dependency_links.txt
+SoundScript.egg-info/requires.txt
+SoundScript.egg-info/top_level.txt
